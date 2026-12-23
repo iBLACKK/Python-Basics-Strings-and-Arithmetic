@@ -19,7 +19,7 @@ Lastly, the project demonstrated use of indexing and slicing for text manipulati
 ![summary](summary-extraction.PNG)
 
 ## How to navigate through the project:
-1. Download the [shop](shop.pynb) and [practice](practice.ipynb) files.
+1. Open the [shop](shop.pynb) and [practice](practice.ipynb) files.
 2. Go through the scripts, cell by cell, to understand how basic operations involving strings, integers, and floats are done. 
 
 
